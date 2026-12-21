@@ -1,6 +1,6 @@
 {
   "name": "mvc_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221164212",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$mvc_app",
     "$mvc",
@@ -152,9 +156,5 @@
     "$mol_support",
     "$mvc_entity_app",
     "$mvc_entity"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
