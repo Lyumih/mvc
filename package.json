@@ -1,6 +1,6 @@
 {
   "name": "mvc_app",
-  "version": "0.0.20261221164212",
+  "version": "0.0.20261222145031",
   "exports": {
     "node": {
       "import": "./node.mjs",
